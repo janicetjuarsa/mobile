@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748084832177",
+    "project_id": "uphmoblieapp23si2",
+    "storage_bucket": "uphmoblieapp23si2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748084832177:android:fa581fde5b9caa3e917f90",
+        "android_client_info": {
+          "package_name": "uph.edu.m23si2.uphmoblieapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCad0z02loM-1lHJoG9rh1QKKRSV9PyX8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
